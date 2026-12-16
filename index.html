@@ -27,26 +27,59 @@
     @media(max-width:900px){.nav-links{gap:13px}.hero-grid{gap:25px}.hero-visual{min-height:360px}.trust-grid{grid-template-columns:repeat(2,1fr)}.trust-item:nth-child(2){border:0}.services{grid-template-columns:repeat(2,1fr)}.why-grid{gap:30px}.steps-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:680px){.container{width:min(100% - 30px,540px)}.topline .container{justify-content:center;text-align:center}.topline span:last-child{display:none}.nav{height:70px}.brand-mark{width:42px;height:42px}.brand-name{font-size:15px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;right:15px;left:15px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.nav-links.show{display:flex}.nav-links a{padding:11px 8px;border-bottom:1px solid #eef3f6}.nav-links a:last-child{border:0}.nav-actions .btn{display:none}.hero{padding:48px 0 55px}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-content{order:1}.hero-visual{order:2;min-height:300px}.hero h1{font-size:35px}.hero-copy{font-size:13px}.hero-visual{min-height:300px}.hero-photo{inset:0 8px 17px 18px}.float-card.one{right:0}.float-card.two{left:0;top:20px}.trust-grid{padding:19px 0;gap:16px 5px}.trust-item{justify-content:flex-start;padding-right:5px}.trust-item b{font-size:11px}.trust-item small{font-size:9px}.trust-icon{font-size:19px}section{padding:62px 0}.section-head{margin-bottom:28px}.services{grid-template-columns:1fr;gap:12px}.service-card{padding:22px}.tracking-box{grid-template-columns:1fr;padding:22px;gap:15px}.tracking-info h2{font-size:23px}.why-grid{grid-template-columns:1fr;gap:28px}.why-image,.why-image img{min-height:290px}.why-content h2{font-size:26px}.benefits{gap:14px}.steps-grid{gap:10px}.step{padding:17px 14px}.exam-card{grid-template-columns:1fr;padding:25px}.exam-bubble{display:none}.contact-grid{grid-template-columns:1fr;gap:20px}.contact-form{padding:18px;grid-template-columns:1fr}.contact-form .wide{grid-column:auto}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.copyright{font-size:9px}.hero-note{font-size:10px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+    /* Refined travel editorial header + hero */
+    .topline{background:#092f4d;padding:7px 0;font-size:11px;letter-spacing:.1px}
+    .topline .container{align-items:center}.topline-sep{opacity:.35;margin:0 7px}
+    .site-header{background:rgba(255,255,255,.96);border-bottom:1px solid #eaf0f3;box-shadow:0 5px 24px rgba(12,48,72,.035)}
+    .nav{height:88px;gap:22px}.brand{gap:12px}.brand-mark{position:relative;width:49px;height:49px;border-radius:17px 17px 17px 5px;background:linear-gradient(145deg,#0c4267,#168fc7);font-size:24px;box-shadow:0 9px 22px #0b588326}.brand-mark span{position:absolute;font-size:9px;right:7px;top:5px;color:#f5c86f}
+    .brand-name{font-size:17px;letter-spacing:-.4px}.brand-name small{font-size:9px;letter-spacing:.7px}
+    .nav-links{gap:clamp(12px,1.65vw,23px);font-size:12px}.nav-links a{position:relative;padding:9px 0;white-space:nowrap}.nav-links a:after{content:"";position:absolute;bottom:1px;right:0;width:0;height:2px;background:var(--blue);border-radius:2px;transition:.25s}.nav-links a:hover:after,.nav-links a.active:after{width:100%}
+    .nav-actions .btn{border-radius:9px;padding:13px 18px;font-size:12px}.btn-primary{background:#087fb9;box-shadow:0 8px 20px #087fb92b}.btn-primary:hover{background:#076b9d}
+    .hero{padding:54px 0 24px;min-height:625px;background:linear-gradient(115deg,#f8fcfe 0%,#eef8fc 54%,#e5f3fa 100%);isolation:isolate}
+    .hero:before{right:auto;left:-210px;top:-330px;width:650px;height:650px;border-color:#1688c714;box-shadow:0 0 0 70px #1688c708,0 0 0 140px #1688c705}
+    .hero-orbit{position:absolute;z-index:-1;border:1px solid #1688c715;border-radius:50%;pointer-events:none}.orbit-a{width:390px;height:390px;left:27%;top:15%}.orbit-b{width:510px;height:510px;left:22%;top:5%}
+    .hero-grid{grid-template-columns:.86fr 1.14fr;gap:clamp(30px,5vw,70px);min-height:500px}
+    .hero-content{padding:25px 0 30px}.eyebrow{background:#fff;border:1px solid #dceef6;color:#0877ae;padding:9px 16px;box-shadow:0 7px 24px #164e6810;font-size:10px;letter-spacing:.1px}.eyebrow i{box-shadow:0 0 0 4px #e8f6fc}
+    .hero h1{font-size:clamp(42px,5.1vw,66px);line-height:1.32;letter-spacing:-2px;margin:24px 0 17px;color:#082d4a}.hero h1 span{color:#1688c7}
+    .hero-copy{font-size:13px;line-height:2.25;max-width:470px;color:#637d8e;margin-bottom:28px}
+    .hero .btn{padding:14px 22px;border-radius:9px;font-size:12px}.hero .btn-outline{border-color:#d1e2eb;background:rgba(255,255,255,.75)}.play-mark{font-size:17px;line-height:1}
+    .hero-note{margin-top:28px;font-size:10px;color:#718897;gap:11px}.note-line{width:35px;height:1px;background:#d2a954;display:inline-block}
+    .hero-visual{min-height:475px;margin:0 0 5px 0}.hero-photo{inset:0 0 22px 22px;border:7px solid #fff;border-radius:165px 165px 22px 22px;box-shadow:0 30px 75px rgba(10,53,78,.19)}
+    .hero-photo img{filter:saturate(.91);transition:transform 1s ease}.hero:hover .hero-photo img{transform:scale(1.035)}
+    .photo-shade{background:linear-gradient(0deg,rgba(4,32,51,.65),transparent 48%),linear-gradient(90deg,rgba(5,35,55,.12),transparent 60%)}
+    .photo-caption{position:absolute;bottom:29px;right:30px;left:25px;color:#fff;display:flex;flex-direction:column;gap:7px}.photo-caption span{font-size:9px;letter-spacing:3px;font-weight:700;color:#d5eaf4}.photo-caption b{font-size:18px;font-weight:700}
+    .float-card{border-radius:13px;padding:13px 16px;box-shadow:0 17px 42px #0b38501c;backdrop-filter:blur(10px)}.float-card.one{bottom:0;right:-22px}.float-card.two{top:62px;left:-24px}.float-icon{width:39px;height:39px;border-radius:11px;background:#eaf7fc}
+    .photo-stamp{position:absolute;left:22px;bottom:1px;width:104px;height:104px;border-radius:50%;background:#fff;box-shadow:0 12px 35px #103b531c;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0b3b5c;border:1px solid #e8f1f5;transform:rotate(-10deg)}.photo-stamp span{color:#d5a64f;font-size:15px}.photo-stamp b{font-size:19px;letter-spacing:2px;line-height:1.2}.photo-stamp small{font-size:6px;letter-spacing:1px;color:#78909e}
+    .hero-bottom{display:flex;justify-content:space-between;align-items:center;color:#8aa0ad;font-size:9px;padding:10px 0 0;position:relative}.hero-bottom>span:first-child{letter-spacing:2px;color:#52758b}.hero-bottom i{display:inline-block;width:35px;height:1px;background:#d1a95e;vertical-align:middle;margin:0 7px}.scroll-cue{color:#668292}
+    @media(max-width:900px){.nav{gap:14px}.nav-links{gap:10px;font-size:10px}.nav-actions .btn{padding:11px 13px}.hero-grid{gap:25px}.hero-visual{min-height:390px}.hero-photo{border-radius:125px 125px 20px 20px}}
+    @media(max-width:680px){.topline{font-size:9px}.topline .container{gap:3px}.topline .container>span:last-child{display:none}.nav{height:72px}.brand-mark{width:43px;height:43px}.brand-name{font-size:15px}.nav-links{top:72px}.hero{padding:38px 0 20px}.hero-grid{grid-template-columns:1fr;gap:22px;min-height:0}.hero-content{order:1;padding:8px 0 0}.hero h1{font-size:43px;line-height:1.35;margin:18px 0 12px}.hero-copy{font-size:12px;line-height:2.05}.hero-visual{order:2;min-height:330px;margin:0 0 10px}.hero-photo{inset:0 5px 18px 12px;border-radius:115px 115px 18px 18px;border-width:5px}.float-card.one{right:-2px;bottom:0}.float-card.two{left:-2px;top:26px}.float-card{padding:10px 12px}.float-icon{width:34px;height:34px}.float-card b{font-size:10px}.float-card small{font-size:8px}.photo-stamp{width:78px;height:78px;left:12px;bottom:0}.photo-stamp b{font-size:15px}.photo-stamp small{font-size:5px}.photo-caption{right:20px;bottom:23px}.photo-caption b{font-size:14px}.hero-bottom{font-size:8px}.scroll-cue{display:none}}
+
   </style>
 </head>
 <body>
-  <div class="topline"><div class="container"><span>✦ <strong>وكالة داس للسفريات والسياحة</strong> — نرافقك في كل خطوة</span><span>خدمات سفر وتأشيرات وحجوزات باهتمام وثقة</span></div></div>
+  <div class="topline"><div class="container"><span>✦ <strong>وكالة داس للسفريات والسياحة</strong> <span class="topline-sep">|</span> نرافقك من التخطيط حتى الانطلاق</span><span>رحلتك تبدأ بخطوة واثقة</span></div></div>
   <header class="site-header"><div class="container nav">
-    <a class="brand" href="#home" aria-label="وكالة داس - الرئيسية"><span class="brand-mark">د</span><span class="brand-name">وكالة داس<small>للسفريات والسياحة</small></span></a>
-    <nav class="nav-links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#tracking">تتبع معاملتك</a><a href="#about">لماذا داس؟</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></nav>
-    <div class="nav-actions"><a class="btn btn-primary" href="#contact">اطلب خدمتك <span>←</span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button></div>
+    <a class="brand" href="#home" aria-label="وكالة داس - الرئيسية"><span class="brand-mark">د<span>✦</span></span><span class="brand-name">وكالة داس<small>للسفريات والسياحة</small></span></a>
+    <nav class="nav-links" id="navLinks"><a class="active" href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#tracking">تتبع معاملتك</a><a href="#about">لماذا داس؟</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></nav>
+    <div class="nav-actions"><a class="btn btn-primary" href="#contact">احجز استشارتك <span>←</span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button></div>
   </div></header>
   <main>
-    <section class="hero" id="home"><div class="container hero-grid">
+    <section class="hero" id="home"><div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div><div class="container hero-grid">
       <div class="hero-content">
-        <span class="eyebrow"><i></i> بوابتك إلى العالم تبدأ من هنا</span>
-        <h1>اكتشف العالم،<br><span>ودع تفاصيل رحلتك علينا.</span></h1>
-        <p class="hero-copy">خطط لرحلتك القادمة براحة واطمئنان. نساعدك في خدمات التأشيرات وحجوزات الطيران وترتيبات السفر، ونرشدك إلى كل خطوة حتى تكون مستعداً للانطلاق.</p>
-        <div class="hero-buttons"><a class="btn btn-primary" href="#services">اكتشف خدماتنا <span>←</span></a><a class="btn btn-outline" href="#tracking">تتبّع معاملتك</a></div>
-        <div class="hero-note"><div class="avatars"><span>د</span><span>✈</span><span>✓</span></div><span>نرتب معك التفاصيل لتسافر بثقة وراحة</span></div>
+        <span class="eyebrow"><i></i> اكتشف وجهتك القادمة مع داس</span>
+        <h1>العالم أقرب<br><span>مما تتخيّل.</span></h1>
+        <p class="hero-copy">من أول فكرة للسفر وحتى تفاصيل رحلتك، نسهّل عليك الطريق بخدمات التأشيرات وحجوزات الطيران والإرشاد والمتابعة. أنت اختر وجهتك، واترك لنا ترتيب الخطوات.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#contact">ابدأ رحلتك معنا <span>←</span></a><a class="btn btn-outline" href="#services"><span class="play-mark">⌕</span> استكشف خدماتنا</a></div>
+        <div class="hero-note"><span class="note-line"></span><span>خدمة تهتم بالتفاصيل، لتسافر براحة واطمئنان</span></div>
       </div>
-      <div class="hero-visual"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1100&q=85" alt="طائرة تحلّق في السماء"><div class="photo-shade"></div></div><div class="float-card one"><span class="float-icon">✈</span><span><b>رحلتك، بخطوات أسهل</b><small>خدمات سفر في مكان واحد</small></span></div><div class="float-card two"><span class="float-icon">✓</span><span><b>متابعة واهتمام</b><small>نوضح لك الخطوة التالية</small></span></div></div>
-    </div></section>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=90" alt="منظر طبيعي ساحر لوجهة سياحية"><div class="photo-shade"></div><div class="photo-caption"><span>YOUR NEXT CHAPTER</span><b>رحلة جديدة.. ذكريات لا تُنسى</b></div></div>
+        <div class="float-card one"><span class="float-icon">✈</span><span><b>وجهتك، أولويتنا</b><small>نساعدك في كل خطوة</small></span></div>
+        <div class="float-card two"><span class="float-icon">✦</span><span><b>خطط بثقة</b><small>إرشاد واهتمام بالتفاصيل</small></span></div>
+        <div class="photo-stamp"><span>✦</span><b>DAAS</b><small>TRAVEL & TOURISM</small></div>
+      </div>
+    </div><div class="hero-bottom container"><span>01 <i></i> 03</span><span>وجهاتك تبدأ من هنا</span><span class="scroll-cue">مرّر لاكتشاف المزيد ↓</span></div></section>
     <div class="trustbar"><div class="container trust-grid"><div class="trust-item"><span class="trust-icon">✈</span><span><b>حجوزات الطيران</b><small>خيارات تناسب خططك</small></span></div><div class="trust-item"><span class="trust-icon">▣</span><span><b>خدمات التأشيرات</b><small>إرشاد في تجهيز المتطلبات</small></span></div><div class="trust-item"><span class="trust-icon">◎</span><span><b>متابعة المعاملات</b><small>ابقَ على اطلاع</small></span></div><div class="trust-item"><span class="trust-icon">♧</span><span><b>دعم ومساعدة</b><small>نجيب عن استفساراتك</small></span></div></div></div>
     <section id="services"><div class="container"><div class="section-head reveal"><span class="kicker">خدماتنا</span><h2>كل ما تحتاجه لرحلتك، في مكان واحد</h2><p>نساعدك في اختيار الخدمة المناسبة ونرشدك إلى الخطوات والمتطلبات بوضوح.</p></div>
       <div class="services">
